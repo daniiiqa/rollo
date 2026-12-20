@@ -258,7 +258,7 @@ checksum = "be1e0bca6c3637f992fc1cc7cbc52a78c1ef6db076dbf1059c4323d6a2048376"
 [[package]]
 name = "disco"
 version = "0.1.0"
-source = "git+https://github.com/daniiiqa/disco#9c85bd7e0d2607d31155217cef28123b269a06cb"
+source = "git+https://github.com/daniiiqa/disco#874469a13a83376957c42e152cb0cddef60025cd"
 dependencies = [
  "cosmic-text",
  "ratatui",
